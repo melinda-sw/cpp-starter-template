@@ -4,7 +4,7 @@ inputs:
   version:
     description: 'Version to install'
     required: false
-    default: '22'
+    default: '23'
   clang-tidy:
     description: 'Install clang-tidy'
     required: false

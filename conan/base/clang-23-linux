@@ -1,0 +1,13 @@
+[settings]
+os=Linux
+compiler=clang
+compiler.cppstd=23
+compiler.version=23
+
+[buildenv]
+CC=clang-23
+CXX=clang++-23
+CPP=clang-cpp-23
+AR=llvm-ar-23
+NM=llvm-nm-23
+RANLIB=llvm-ranlib-23

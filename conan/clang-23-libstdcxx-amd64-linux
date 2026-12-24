@@ -1,4 +1,4 @@
-include(base/clang-22-linux)
+include(base/clang-23-linux)
 
 [settings]
 arch=x86_64

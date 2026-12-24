@@ -19,10 +19,9 @@ AllowShortFunctionsOnASingleLine: All
 AllowShortIfStatementsOnASingleLine: 'false'
 AllowShortLoopsOnASingleLine: 'false'
 AllowShortNamespacesOnASingleLine: 'false'
+AllowShortRecordOnASingleLine: Empty
 AlwaysBreakBeforeMultilineStrings: 'true'
-BinPackArguments: 'false'
 BinPackLongBracedList: 'false'
-BinPackParameters: 'false'
 BitFieldColonSpacing: Both
 BreakAdjacentStringLiterals: 'true'
 BreakAfterReturnType: Automatic
@@ -74,7 +73,11 @@ NumericLiteralCase:
   HexDigit: Upper
   Prefix: Lower
   Suffix: Lower
+PackArguments:
+  BinPack: OnePerLine
 PackConstructorInitializers: CurrentLine
+PackParameters:
+  BinPack: OnePerLine
 PenaltyBreakBeforeFirstCallParameter: '0'
 PPIndentWidth: '-1'
 PointerAlignment: Left
