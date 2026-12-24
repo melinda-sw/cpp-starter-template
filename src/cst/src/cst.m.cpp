@@ -1,3 +1,3 @@
-#include <fmt/base.h>
+#include <format> 
 
-int main() { fmt::print("Hello {}\n", "world!"); }
+int main() { std::print("Hello {}\n", "world!"); }

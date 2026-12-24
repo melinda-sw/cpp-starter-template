@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   clang-asan-leak-undefined:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     
     env:
       GCC_VER: 15
@@ -46,7 +46,7 @@ jobs:
           ctest --preset relwithdebinfo
 
   gcc-tsan:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     
     env:
       GCC_VER: 15

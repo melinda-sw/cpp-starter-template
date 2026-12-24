@@ -22,9 +22,6 @@ class CSTConan(ConanFile):
 
     implements = ["auto_shared_fpic"]
 
-    def requirements(self):
-        self.requires("fmt/12.2.1")
-
     def build_requirements(self):
         self.tool_requires("cmake/[^4.5]")
         self.test_requires("catch2/3.16.1")
