@@ -10,12 +10,12 @@ Necessary build tools are:
 * One of supported compilers:
   * Clang-23 (libstdc++ or libc++)
   * GCC-15
-  * Visual Studio 2022 (MSVC v194)
+  * Visual Studio 2026 (MSVC v194)
 * Ninja (if using Clang on Windows)
 
 ### Cross compilation
 Supported architecture for cross compilation is Linux AArch64 with one of following compilers:
-* GCC-14
+* GCC-15
 * Clang-23 (libstdc++ or libc++)
 
 Note that the compilation flags assume ARM Cortex-A76. Which can be changed in corresponding Conan profiles.
@@ -102,7 +102,7 @@ conan install . --profile=conan/clang-23-libstdcxx-amd64-linux --profile=conan/o
 * Conan profiles for `Clang` and `GCC` sanitizers are: `gnulike-address-sanitizer`, `gnulike-leak-sanitizer`, `gnulike-thread-sanitizer`, `gnulike-undefined-sanitizer`
   * Thread sanitizer cannot be used in combination with any other sanitizer
 * Conan profile for `MSVC` compiler is: `msvc-amd64-windows-address-sanitizer`
-  * Run the compiled executables from the developer command prompt, or execute `call "C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\VsDevCmd.bat" -arch=amd64 -host_arch=amd64` to correctly set up search paths for runtime libraries
+  * Run the compiled executables from the developer command prompt, or execute `call "C:\Program Files\Microsoft Visual Studio\2026\Enterprise\Common7\Tools\VsDevCmd.bat" -arch=amd64 -host_arch=amd64` to correctly set up search paths for runtime libraries
 
 ### Alternative linker
 Enable use of non-default linker by adding an additional profile to the `conan install` conmmand,

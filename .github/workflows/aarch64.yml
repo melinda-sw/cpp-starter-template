@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-24.04
     
     env:
-      GCC_VER: 14
+      GCC_VER: 15
       CLANG_VER: 23
       
     strategy:
