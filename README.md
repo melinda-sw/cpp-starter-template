@@ -4,8 +4,8 @@ Template set up with basic infrastructure for C++ projects
 
 ## Building
 Necessary build tools are:
-* CMake 3.27 or higher
-* Conan 2.26 or higher
+* CMake 4.3 or higher
+* Conan 2.28 or higher
   * See [installation instructions](https://docs.conan.io/2/installation.html)
 * One of supported compilers:
   * Clang-23 (libstdc++ or libc++)

@@ -4,14 +4,14 @@ inputs:
   version:
     description: 'Version to install'
     required: false
-    default: '2.20.0'
+    default: '2.23.0'
 runs:
   using: 'composite'
   steps:
       - name: Checkout Cppcheck repository
         uses: actions/checkout@v4
         with:
-          repository: danmar/cppcheck
+          repository: cppcheck-opensource/cppcheck
           path: cppcheck 
           ref: ${{ inputs.version }}
 
