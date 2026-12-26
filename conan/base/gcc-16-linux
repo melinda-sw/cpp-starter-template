@@ -1,0 +1,14 @@
+[settings]
+os=Linux
+compiler=gcc
+compiler.cppstd=23
+compiler.libcxx=libstdc++11
+compiler.version=16
+
+[buildenv]
+CC=gcc-16
+CXX=g++-16
+CPP=cpp-16
+AR=gcc-ar-16
+NM=gcc-nm-16
+RANLIB=gcc-ranlib-16
