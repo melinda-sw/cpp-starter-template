@@ -9,13 +9,13 @@ Necessary build tools are:
   * See [installation instructions](https://docs.conan.io/2/installation.html)
 * One of supported compilers:
   * Clang-23 (libstdc++ or libc++)
-  * GCC-15
+  * GCC-16
   * Visual Studio 2026 (MSVC v194)
 * Ninja (if using Clang on Windows)
 
 ### Cross compilation
 Supported architecture for cross compilation is Linux AArch64 with one of following compilers:
-* GCC-15
+* GCC-16
 * Clang-23 (libstdc++ or libc++)
 
 Note that the compilation flags assume ARM Cortex-A76. Which can be changed in corresponding Conan profiles.

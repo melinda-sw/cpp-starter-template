@@ -4,7 +4,7 @@ inputs:
   version:
     description: 'Version to install'
     required: false
-    default: '15'
+    default: '16'
   arch:
     description: 'Target architecture'
     required: false

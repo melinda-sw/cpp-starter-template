@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-26.04
     
     env:
-      GCC_VER: 15
+      GCC_VER: 16
       CLANG_VER: 23
 
     steps:
@@ -49,7 +49,7 @@ jobs:
     runs-on: ubuntu-26.04
     
     env:
-      GCC_VER: 15
+      GCC_VER: 16
         
     steps:
       - name: Checkout repository from github
