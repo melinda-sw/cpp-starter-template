@@ -4,7 +4,7 @@ inputs:
   version:
     description: 'Version to install'
     required: false
-    default: '22'
+    default: '23'
 runs:
   using: 'composite'
   steps:

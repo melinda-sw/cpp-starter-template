@@ -11,11 +11,11 @@ concurrency:
 
 jobs:
   clang-tidy:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     
     env:
       GCC_VER: 15
-      CLANG_VER: 22
+      CLANG_VER: 23
       
     steps:
       - name: Checkout repository from github
@@ -45,11 +45,11 @@ jobs:
           cmake --build --preset debug
 
   iwyu:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     
     env:
       GCC_VER: 15
-      CLANG_VER: 22
+      CLANG_VER: 23
       
     steps:
       - name: Checkout repository from github
@@ -81,7 +81,7 @@ jobs:
           cmake --build --preset debug
 
   gcc-analyzer:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     
     env:
       GCC_VER: 15
@@ -108,7 +108,7 @@ jobs:
           cmake --build --preset debug
 
   cppcheck:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     
     env:
       GCC_VER: 15

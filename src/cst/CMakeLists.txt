@@ -7,7 +7,6 @@ target_sources(cst
 
 target_link_libraries(cst
     PRIVATE
-        fmt::fmt
         project-options
 )
 

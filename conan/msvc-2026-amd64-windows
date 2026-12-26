@@ -3,7 +3,7 @@ arch=x86_64
 compiler=msvc
 compiler.cppstd=23
 compiler.runtime=dynamic
-compiler.version=194
+compiler.version=195
 os=Windows
 
 [conf]
